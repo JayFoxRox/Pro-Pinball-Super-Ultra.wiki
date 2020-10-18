@@ -13,12 +13,14 @@ If you have links to *official* changelogs / READMEs, feel free to also add thos
 
 - http://download.pro-pinball.com/kickstarter/Windows/ProPinballSetup_1.2.3.exe
 - http://download.pro-pinball.com/kickstarter/Windows/ProPinballSetup_1.2.1.exe
+- http://download.pro-pinball.com/kickstarter/Windows/ProPinballSetup_1.1.0.exe
 - http://download.pro-pinball.com/kickstarter/Windows/ProPinballSetup_1.0.0.exe
 
 **macOS**
 
 - http://download.pro-pinball.com/kickstarter/Mac/ProPinball_1.2.3.dmg
 - http://download.pro-pinball.com/kickstarter/Mac/ProPinball_1.2.1.dmg
+- http://download.pro-pinball.com/kickstarter/Mac/ProPinball_1.1.0.dmg
 - http://download.pro-pinball.com/kickstarter/Mac/ProPinball_1.0.0.dmg
 
 **Linux**
