@@ -7,6 +7,8 @@ Ideally, all of these links should be saved in archive.org, too (see "Save Page 
 Please contribute your own *official* links / version numbers.
 Having access to these files means that a better and wider support for Pro Pinball Super-Ultra can be provided.
 
+There are other versions listed in the Steam changelog: https://store.steampowered.com/newshub/app/287900.
+
 If you have links to *official* changelogs / READMEs, feel free to also add those. Also add other platforms if they exist.
 
 **Windows**
