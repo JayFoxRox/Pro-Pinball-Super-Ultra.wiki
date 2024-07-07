@@ -15,6 +15,7 @@ When you are in the options menu, the views are as follows:
 
 ## How to install
 1. download the pack for your view and vertical resolution
+   - usually the first number of the zip file name tells you which resolution the pack is for
 2. go to (game install folder)`/extra_data/timeshock`
 3. go to folder named after your view (e.g. `high_no_backbox`)
 4. create sub-folder, named exactly like your zip file (e.g. `1440_1440_4096`)
@@ -26,16 +27,43 @@ Restart Pro Pinball, if it was running while you copied the GFX pack there.
 # GFX Pack Downloads
 
 ## high_no_backbox
+- http://download.pro-pinball.com/ultra/gfx/timeshock/high_no_backbox/768_768_2048.zip
+- http://download.pro-pinball.com/ultra/gfx/timeshock/high_no_backbox/800_800_2048.zip
+- http://download.pro-pinball.com/ultra/gfx/timeshock/high_no_backbox/900_900_2048.zip
+- http://download.pro-pinball.com/ultra/gfx/timeshock/high_no_backbox/1024_1024_2048.zip
+- http://download.pro-pinball.com/ultra/gfx/timeshock/high_no_backbox/1050_1050_2048.zip
 - http://download.pro-pinball.com/ultra/gfx/timeshock/high_no_backbox/1080_1080_2048.zip
+- http://download.pro-pinball.com/ultra/gfx/timeshock/high_no_backbox/1200_1200_2048.zip
 - http://download.pro-pinball.com/ultra/gfx/timeshock/high_no_backbox/1440_1440_4096.zip
+- http://download.pro-pinball.com/ultra/gfx/timeshock/high_no_backbox/1600_1600_4096.zip
+- http://download.pro-pinball.com/ultra/gfx/timeshock/high_no_backbox/1800_1800_4096.zip
+- http://download.pro-pinball.com/ultra/gfx/timeshock/high_no_backbox/1900_1900_4096.zip
 
 ## medium
+- http://download.pro-pinball.com/ultra/gfx/timeshock/medium/768_768_2048.zip
+- http://download.pro-pinball.com/ultra/gfx/timeshock/medium/800_800_2048.zip
+- http://download.pro-pinball.com/ultra/gfx/timeshock/medium/900_900_2048.zip
+- http://download.pro-pinball.com/ultra/gfx/timeshock/medium/1024_1024_2048.zip
 - http://download.pro-pinball.com/ultra/gfx/timeshock/medium/1080_1080_2048.zip
+- http://download.pro-pinball.com/ultra/gfx/timeshock/medium/1050_1050_2048.zip
+- http://download.pro-pinball.com/ultra/gfx/timeshock/medium/1200_1200_2048.zip
 - http://download.pro-pinball.com/ultra/gfx/timeshock/medium/1440_1440_4096.zip
+- http://download.pro-pinball.com/ultra/gfx/timeshock/medium/1600_1600_4096.zip
+- http://download.pro-pinball.com/ultra/gfx/timeshock/medium/1800_1800_4096.zip
+- http://download.pro-pinball.com/ultra/gfx/timeshock/medium/2160_2160_4096.zip
 
 ## low
+- http://download.pro-pinball.com/ultra/gfx/timeshock/low/768_768_2048.zip
+- http://download.pro-pinball.com/ultra/gfx/timeshock/low/800_800_2048.zip
+- http://download.pro-pinball.com/ultra/gfx/timeshock/low/900_900_2048.zip
+- http://download.pro-pinball.com/ultra/gfx/timeshock/low/1024_1024_2048.zip
+- http://download.pro-pinball.com/ultra/gfx/timeshock/low/1050_1050_2048.zip
 - http://download.pro-pinball.com/ultra/gfx/timeshock/low/1080_1080_2048.zip
+- http://download.pro-pinball.com/ultra/gfx/timeshock/low/1200_1200_2048.zip
 - http://download.pro-pinball.com/ultra/gfx/timeshock/low/1440_1440_4096.zip
+- http://download.pro-pinball.com/ultra/gfx/timeshock/low/1600_1600_4096.zip
+- http://download.pro-pinball.com/ultra/gfx/timeshock/low/1800_1800_4096.zip
+- http://download.pro-pinball.com/ultra/gfx/timeshock/low/2160_2160_4096.zip
 
 ## high
 - http://download.pro-pinball.com/ultra/gfx/timeshock/high/768_854.zip
@@ -51,5 +79,14 @@ Restart Pro Pinball, if it was running while you copied the GFX pack there.
 - http://download.pro-pinball.com/ultra/gfx/timeshock/high/2560_2560.zip
 
 ## medium_with_backbox
+- http://download.pro-pinball.com/ultra/gfx/timeshock/medium_with_backbox/768_912_2048.zip
+- http://download.pro-pinball.com/ultra/gfx/timeshock/medium_with_backbox/800_950_2048.zip
+- http://download.pro-pinball.com/ultra/gfx/timeshock/medium_with_backbox/900_1068_2048.zip
+- http://download.pro-pinball.com/ultra/gfx/timeshock/medium_with_backbox/1024_1216_4096.zip
+- http://download.pro-pinball.com/ultra/gfx/timeshock/medium_with_backbox/1050_1246_4096.zip
+- http://download.pro-pinball.com/ultra/gfx/timeshock/medium_with_backbox/1200_1424_4096.zip
 - http://download.pro-pinball.com/ultra/gfx/timeshock/medium_with_backbox/1080_1282_4096.zip
 - http://download.pro-pinball.com/ultra/gfx/timeshock/medium_with_backbox/1440_1708_4096.zip
+- http://download.pro-pinball.com/ultra/gfx/timeshock/medium_with_backbox/1600_1898_4096.zip
+- http://download.pro-pinball.com/ultra/gfx/timeshock/medium_with_backbox/1800_2136_4096.zip
+- http://download.pro-pinball.com/ultra/gfx/timeshock/medium_with_backbox/2160_2564_4096.zip
