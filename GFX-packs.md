@@ -84,8 +84,8 @@ Restart Pro Pinball, if it was running while you copied the GFX pack there.
 - http://download.pro-pinball.com/ultra/gfx/timeshock/medium_with_backbox/900_1068_2048.zip
 - http://download.pro-pinball.com/ultra/gfx/timeshock/medium_with_backbox/1024_1216_4096.zip
 - http://download.pro-pinball.com/ultra/gfx/timeshock/medium_with_backbox/1050_1246_4096.zip
-- http://download.pro-pinball.com/ultra/gfx/timeshock/medium_with_backbox/1200_1424_4096.zip
 - http://download.pro-pinball.com/ultra/gfx/timeshock/medium_with_backbox/1080_1282_4096.zip
+- http://download.pro-pinball.com/ultra/gfx/timeshock/medium_with_backbox/1200_1424_4096.zip
 - http://download.pro-pinball.com/ultra/gfx/timeshock/medium_with_backbox/1440_1708_4096.zip
 - http://download.pro-pinball.com/ultra/gfx/timeshock/medium_with_backbox/1600_1898_4096.zip
 - http://download.pro-pinball.com/ultra/gfx/timeshock/medium_with_backbox/1800_2136_4096.zip
