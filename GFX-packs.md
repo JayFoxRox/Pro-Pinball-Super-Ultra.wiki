@@ -20,7 +20,7 @@ When you are in the options menu, the views are as follows:
 3. go to folder named after your view (e.g. `high_no_backbox`)
 4. create sub-folder, named exactly like your zip file (e.g. `1440_1440_4096`)
 5. extract correct zip here
-6. create a file just named `installed`, with 0 bytes
+6. create a file just named `installed`, with 0 bytes inside the sub-folder
 
 Restart Pro Pinball, if it was running while you copied the GFX pack there.
 
